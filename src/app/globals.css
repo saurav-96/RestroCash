@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-serif), "Playfair Display", Georgia, serif;
+  --color-burgundy: #4A1525;
+  --color-burgundy-dark: #380E1B;
+  --color-burgundy-soft: #521728;
+  --color-peach: #E89D7C;
+  --color-canvas: #FCF7F5;
+  --color-surface: #FBF2EE;
+  --color-border-warm: #EBD8D0;
+  --color-espresso: #1F171A;
+  --color-muted-warm: #6B5E62;
+  --color-crimson: #E11D48;
+}
+
+:root {
+  --bg-canvas: #FCF7F5;
+  --bg-surface: #FBF2EE;
+  --border-warm: #EBD8D0;
+  --brand-burgundy: #4A1525;
+  --brand-burgundy-soft: #521728;
+  --brand-peach: #E89D7C;
+  --ink-espresso: #1F171A;
+  --ink-muted: #6B5E62;
+  --badge-offer: #E11D48;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-espresso);
+  font-family: var(--font-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-serif), "Playfair Display", Georgia, serif;
+}
+
+/* Horizontal carousels with clean hidden scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle warm card shadow */
+.rc-card {
+  background: #ffffff;
+  border: 1px solid #EBD8D0;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px -4px rgba(74, 21, 37, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.rc-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgba(74, 21, 37, 0.14);
+  border-color: #dec3b8;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
